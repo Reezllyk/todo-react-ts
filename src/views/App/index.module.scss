@@ -99,57 +99,80 @@
 
   &::before {
     background-image:
-            radial-gradient(
-                    rgba(255,255,255,0.8) 2px,
-                    transparent 1px
-            );
+            radial-gradient(rgba(255,255,255,0.9) 1.5px, transparent 2px),
+            radial-gradient(rgba(255,255,255,0.5) 2px, transparent 2px),
+            radial-gradient(rgba(255,255,255,0.25) 1px, transparent 2px);
 
-    background-size: 180px 180px;
+    background-size:
+            180px 180px,
+            260px 260px,
+            340px 340px;
 
-    opacity: 0.25;
+    background-position:
+            0 0,
+            40px 120px,
+            130px 70px;
 
-    animation-name: particlesFloat;
-    animation-duration: 25s;
+    opacity: 0.45;
+
+    animation:
+            particlesFloat 120s linear infinite;
   }
 
   &::after {
     background-image:
-            radial-gradient(
-                    rgba(255,255,255,0.25) 2px,
-                    transparent 2px
-            );
+            radial-gradient(rgba(255,255,255,0.35) 1px, transparent 2px),
+            radial-gradient(rgba(255,255,255,0.15) 2px, transparent 3px);
 
-    background-size: 320px 320px;
+    background-size:
+            300px 300px,
+            500px 500px;
 
-    opacity: 0.15;
+    background-position:
+            100px 40px,
+            250px 180px;
+
+    opacity: 0.2;
 
     filter: blur(1px);
 
-    animation-name: particlesFloatReverse;
-    animation-duration: 40s;
+    animation:
+            particlesFloatReverse 180s linear infinite;
+  }
+
+  &::before,
+  &::after {
+    inset: -200px;
   }
 }
 
 @keyframes particlesFloat {
   from {
-    transform: translateY(0);
+    transform:
+            translateY(-500px)
+            translateX(0px);
   }
 
   to {
-    transform: translateY(180px);
+    transform:
+            translateY(500px)
+            translateX(-80px);
   }
 }
 
 @keyframes particlesFloatReverse {
   from {
-    transform: translateY(0);
+    transform:
+            translateY(500px)
+            translateX(0px);
   }
 
   to {
-    transform: translateY(-220px);
+    transform:
+            translateY(-500px)
+            translateX(120px);
   }
 }
-
 
 .filters {
   display: flex;

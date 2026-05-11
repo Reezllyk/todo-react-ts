@@ -13,6 +13,7 @@
     align-items: center;
     padding: 12px 15px;
     cursor: pointer;
+    min-width: 0;
   }
 
   &Checkbox {
@@ -23,7 +24,16 @@
 
   &Title {
     padding: 5px;
-    line-height: 1.2;
+    line-height: 1.3;
+
+    overflow-wrap: anywhere;
+    word-break: break-word;
+
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
   }
 
   &EditTitle {
