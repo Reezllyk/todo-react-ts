@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Roboto:wght@400;500&display=swap');
+
+body {
+  font: 16px/1.4 'Roboto', sans-serif;
+  background:
+          radial-gradient(
+                  circle at top left,
+                  #7B4DFF 0%,
+                  transparent 35%
+          ),
+          radial-gradient(
+                  circle at bottom right,
+                  #007BFF 0%,
+                  transparent 40%
+          ),
+          linear-gradient(
+                  135deg,
+                  #1D2671 0%,
+                  #0F52BA 100%
+          );
+  overflow-x: hidden;
+  min-height: 100vh;
+  padding: 1rem;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
